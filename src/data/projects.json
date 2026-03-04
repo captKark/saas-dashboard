@@ -1,0 +1,12 @@
+[
+  {
+    "id": "p1",
+    "name": "Frontend Architecture",
+    "description": "Setup the React application and types."
+  },
+  {
+    "id": "p2",
+    "name": "Backend API Design",
+    "description": "Drafting endpoints for the secure document manager."
+  }
+]
